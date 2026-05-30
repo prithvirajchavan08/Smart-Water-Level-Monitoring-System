@@ -1,0 +1,6 @@
+{
+  "name": "Smart Water Level Monitor",
+  "description": "A professional, real-time IoT dashboard for monitoring water levels with ThingSpeak integration, animated status visualizations, alerts, and historical chart displays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
